@@ -52,4 +52,9 @@ WMS 1.3 revision 1.16
 - [#19](https://github.com/opengeospatial/ets-wms13/issues/19) - Invalid function calls in time:main
 - [#7](https://github.com/opengeospatial/ets-wms13/issues/7) - image/png8 and image/png24 are not valid iana media types
 
+WMS Client 1.3 revision 1.2
+--------------------------------
 
+  - [#20](https://github.com/opengeospatial/ets-wms-client13/issues/20) - Modify REST endpoints for default web config
+  - [#19](https://github.com/opengeospatial/ets-wms-client13/issues/19) - Update reference implementation links
+  - [#18](https://github.com/opengeospatial/ets-wms-client13/issues/18) - Move JAX-RS resources from `teamenegine-spi` module
