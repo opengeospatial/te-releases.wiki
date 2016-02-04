@@ -21,5 +21,5 @@ Click on the links to get more details about the revision.
 
 These test were required to be updated in the Production web site due to structural changes 
 
-* KML 2.2 revision 1.12
-* WMS 1.3 Client revision 1.2
+* [KML 2.2 revision 1.12](http://opengeospatial.github.io/ets-kml22/changelog.html) 
+* [WMS Client 1.3 revision 1.2](http://opengeospatial.github.io/ets-wms-client13/relnotes.html)
