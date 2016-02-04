@@ -21,5 +21,5 @@ Click on the links to get more details about the revision.
 
 These test were required to be updated in the Production web site due to structural changes 
 
-* KML 2.2
-* WMS 1.3 Client
+* KML 2.2 revision 1.12
+* WMS 1.3 Client revision 1.2
