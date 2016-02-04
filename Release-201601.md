@@ -19,7 +19,7 @@ Click on the links to get more details about the revision.
 * WMS 1.3 revision 1.15 - no [issues](https://github.com/opengeospatial/ets-wms13/issues?q=milestone%3A1.15) were reported related to this release
 * WMS 1.1.1 revision 1.12 - no [issues](https://github.com/opengeospatial/ets-wms11/issues?q=milestone%3A1.12) were reported related to this release
 
-These test were required to updated in the Production web site due to structural changes 
+These test were required to be updated in the Production web site due to structural changes 
 
 * KML 2.2
 * WMS 1.3 Client
