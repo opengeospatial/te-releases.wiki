@@ -2,9 +2,12 @@
 
 Click on the links to get more details about the revision.
 
-Note: TEAM Engine and the test were build with Java 8.
 
+## TEAM Engine
 [TEAM Engine 4.6](http://opengeospatial.github.io/teamengine/relnotes.html)
+- Updated to build with Java 8.
+- User Interface was simplified when selecting a test.
+
 
 ## New revisions of tests in the OGC beta website
 * [GML 3.2.1 revision 1.23](http://opengeospatial.github.io/ets-gml32/changelog.html)
