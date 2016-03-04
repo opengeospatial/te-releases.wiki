@@ -27,5 +27,5 @@ We will move the following tests to production in the next release (first week o
 * [GML 3.2.1 revision 1.23](http://opengeospatial.github.io/ets-gml32/)
 * [WCS 1.1 revision 1.7](http://opengeospatial.github.io/ets-wcs11/relnotes.html)
 * [WFS 1.0 revision 1.11](http://opengeospatial.github.io/ets-wfs10/relnotes.html)
-* [WFS 2.0 revision 1.21](http://opengeospatial.github.io/ets-wfs20/relnotes.html)
+* [WFS 2.0 revision 1.21](http://opengeospatial.github.io/ets-wfs20/changelog.html)
 * [WMS 1.1 revision 1.13](http://opengeospatial.github.io/ets-wms11/relnotes.html)
