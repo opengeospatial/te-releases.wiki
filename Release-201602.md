@@ -5,12 +5,12 @@ Click on the links to get more details about the revision.
 [TEAM ENGINE 4.6](http://opengeospatial.github.io/teamengine/relnotes.html)
 
 ## New revisions of tests in the OGC beta website
-* [GML 3.2.1 revision 1.23](http://opengeospatial.github.io/ets-gml23/relnotes.html)
-* [KML 2.x revision 0.4](http://opengeospatial.github.io/ets-kml2x/relnotes.html) - Can test KML 2.3!
-* [OWC 1.0 revision 0.1](http://opengeospatial.github.io/ets-owc10/relnotes.html)
+* [GML 3.2.1 revision 1.23](http://opengeospatial.github.io/ets-gml32/changelog.html)
+* [KML 2.x revision 0.4](http://opengeospatial.github.io/ets-kml2/changelog.html) - Can test KML 2.3!
+* [OWC 1.0 revision 0.1](http://opengeospatial.github.io/ets-owc10/changelog.html)
 * [WCS 1.1 revision 1.7](http://opengeospatial.github.io/ets-wcs11/relnotes.html)
 * [WFS 1.0 revision 1.11](http://opengeospatial.github.io/ets-wfs10/relnotes.html)
-* [WFS 2.0 revision 1.21](http://opengeospatial.github.io/ets-wfs20/relnotes.html)
+* [WFS 2.0 revision 1.21](http://opengeospatial.github.io/ets-wfs20/changelog.html)
 * [WMS 1.1 revision 1.13](http://opengeospatial.github.io/ets-wms11/relnotes.html)
 
 
@@ -24,9 +24,8 @@ Click on the links to get more details about the revision.
 
 We will move the following tests to production in the next release (first week of April) unless there are any issues or objections.
 
-* [GML 3.2.1 revision 1.23](http://opengeospatial.github.io/ets-gml23/relnotes.html)
+* [GML 3.2.1 revision 1.23](http://opengeospatial.github.io/ets-gml32/)
 * [WCS 1.1 revision 1.7](http://opengeospatial.github.io/ets-wcs11/relnotes.html)
 * [WFS 1.0 revision 1.11](http://opengeospatial.github.io/ets-wfs10/relnotes.html)
 * [WFS 2.0 revision 1.21](http://opengeospatial.github.io/ets-wfs20/relnotes.html)
 * [WMS 1.1 revision 1.13](http://opengeospatial.github.io/ets-wms11/relnotes.html)
-
