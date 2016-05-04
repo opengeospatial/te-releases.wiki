@@ -19,7 +19,7 @@ Click on the links to get more details about the revision.
 ## New revisions of tests in the OGC production website
 
 * [WFS 2.0 revision 1.21.1](http://opengeospatial.github.io/ets-wfs20/changelog.html)
-* [GML 3.2.1 revision 1.23](http://opengeospatial.github.io/ets-wfs20/changelog.html)
+* [GML 3.2.1 revision 1.23](http://opengeospatial.github.io/ets-gml32/changelog.html)
 * [WMS 1.1 revision 1.13](http://opengeospatial.github.io/ets-wms11/relnotes.html)
 * [WFS 1.0 revision 1.11](http://opengeospatial.github.io/ets-wfs10/relnotes.html)
 * [WCS 1.1 revision 1.7](http://opengeospatial.github.io/ets-wcs11/relnotes.html)
